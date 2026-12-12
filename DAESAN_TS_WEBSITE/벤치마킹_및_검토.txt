@@ -1,0 +1,53 @@
+공식 웹페이지 정보 구조 검토 (2026-12-10)
+
+Hennig
+https://hennigworldwide.com/c-series-wipers
+적용: 제품 유형과 립·지지부 설명, 도면 연결
+
+Trelleborg
+https://www.trelleborg.com/en/seals/products-and-solutions
+적용: 제품 분류와 견적 동선
+
+Freudenberg
+https://www.fst.com/products/
+적용: 제품군의 기능 및 재질 중심 분류
+
+NOK
+https://nok.nokgrp.com/en/business_product/
+적용: 한 문장으로 기능을 설명하는 제품 목록
+
+Sumitomo Riko
+https://www.sumitomoriko.co.jp/english/product/
+적용: 산업과 제품의 관계 설명
+
+SKF
+https://www.skf.com/us/products/industrial-seals
+적용: 제품군별 분류; 본문 접근 제한, 검색 결과 참고
+
+Hutchinson
+https://precisionsealingsystems.hutchinson.com/en/product/sealing-profiles/
+적용: 제품 역할, 형태, 특징 순서
+
+Continental
+https://www.continental-industry.com/kr/en/products-solutions
+적용: 큰 제품 사진과 짧은 개요
+
+Festo
+https://www.festo.com/us/en/full-category-overview
+적용: 계층별 제품 분류
+
+SMC
+https://www.smcworld.com/en-jp/
+적용: 제품 정보와 기술 자료 분리
+
+Bosch Rexroth
+https://www.boschrexroth.com/en/us/
+적용: 사업 분류, 제품 탐색, 문의
+
+Parker
+https://discover.parker.com/eps-quick-reference
+적용: 기술 문의, 카탈로그 연결
+
+주소 출처: 사람인/NICE 2024-06-27 공개 기업정보 (동일 업체 및 최신 주소 확인 필요).
+영상은 실제 촬영이나 생성형 영상 모델이 아닌 새 산업 기술 개념 모션그래픽.
+영상 관련 대기업 영상 10편 시청 검증은 완료되지 않음.
