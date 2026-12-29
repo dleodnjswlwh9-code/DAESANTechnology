@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>문의 관리 | 대산 TS</title><link rel="icon" type="image/png" href="assets/seo-icon.png"><link rel="stylesheet" href="assets/admin.css"></head>
+<body>
+<header class="top"><div class="top-inner"><a class="brand" href="index.html"><img src="assets/logo-green.png" alt="" width="38" height="38"><span>대산 TS</span></a><span class="top-divider"></span><span class="area">관리자</span><div class="top-right"><a class="home-link" href="index.html">홈페이지</a><button class="outline" id="logout" hidden type="button">로그아웃</button></div></div></header>
+<main>
+<section id="login-view" class="login-shell"><div class="login">
+<div class="login-mark"><img src="assets/logo-green.png" alt="" width="54" height="54"></div>
+<h1>관리자 로그인</h1><p class="sub">문의 접수 내역을 확인하려면 로그인하세요.</p>
+<form id="login-form" method="post" action="admin.html">
+<label for="password">비밀번호</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="비밀번호를 입력하세요" required>
+<button id="login-button" class="primary wide" type="submit" disabled>로그인</button>
+<p id="login-message" class="message" role="status">관리자 시스템 준비 중입니다.</p>
+</form><a class="back-link" href="index.html">홈페이지로 돌아가기</a>
+</div></section>
+<section id="inbox-view" class="dashboard" hidden>
+<div class="pagehead"><div><p class="overline">고객 문의 관리</p><h1>문의함</h1><p class="sub">제품 견적 및 기술 문의 접수 내역</p></div><div class="actions"><button class="outline" id="refresh" type="button">새로고침</button><button class="primary" id="export" type="button">CSV 다운로드</button></div></div>
+<div id="stats" class="stats">
+<button class="stat active" data-filter="all"><span>전체 문의</span><strong id="total-count">0</strong><small>전체 접수 내역</small></button>
+<button class="stat" data-filter="new"><span>신규 문의</span><strong id="new-count" class="green">0</strong><small>확인이 필요한 문의</small></button>
+<button class="stat" data-filter="progress"><span>상담 중</span><strong id="progress-count">0</strong><small>현재 처리 중인 문의</small></button>
+<button class="stat" data-filter="done"><span>처리 완료</span><strong id="done-count">0</strong><small>처리가 끝난 문의</small></button>
+</div>
+<section class="panel"><div class="panel-head"><div><h2>문의 내역</h2><p class="sub" id="list-info">0건</p></div><div class="filters"><label class="sr-only" for="query">검색</label><input id="query" type="search" placeholder="회사명, 담당자, 제품, 문의 내용 검색"><label class="sr-only" for="product-filter">제품</label><select id="product-filter"><option value="all">전체 제품</option><option value="wiper">공작기계 와이퍼</option><option value="silicone">실리콘 압출</option><option value="urethane">우레탄</option><option value="resin">TR · TPR · PVC 압출</option><option value="rubber">특수고무</option><option value="other">기타</option></select></div></div>
+<div class="table-scroll"><table><thead><tr><th>접수일</th><th>회사명 / 담당자</th><th>문의 구분</th><th>제품</th><th>처리 상태</th><th><span class="sr-only">상세보기</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="empty" class="empty" hidden>해당 문의 내역이 없습니다.</div>
+<p id="inbox-message" class="message list-message" role="status"></p>
+</section>
+<p class="privacy">문의에는 고객 개인정보가 포함됩니다. 열람 및 다운로드 파일은 업무 목적에 한해 안전하게 관리해 주세요.</p>
+</section>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"><div class="detail-top"><div><p class="overline">문의 상세</p><h2 id="detail-title">문의 상세</h2></div><button id="close-detail" class="outline" type="button" aria-label="닫기">닫기</button></div><div class="detail-content"><div id="detail-fields" class="detail-grid"></div><section class="detail-section"><h3>문의 내용</h3><p id="detail-body" class="body-text"></p></section>
+<section class="detail-section"><h3>상담 관리</h3><label for="edit-status">처리 상태</label><select id="edit-status"><option value="new">신규</option><option value="progress">상담 중</option><option value="done">처리 완료</option></select><label for="edit-note">관리자 메모</label><textarea id="edit-note" rows="4" maxlength="2000" placeholder="상담 진행 내용 또는 후속 조치를 기록하세요."></textarea></section>
+<p id="detail-message" class="message" role="status"></p></div>
+<div class="detail-actions"><button id="delete-inquiry" class="danger" type="button">문의 삭제</button><button id="save-inquiry" class="primary" type="button">변경 저장</button></div></dialog>
+<footer>© 대산 TS</footer>
+<script type="module" src="assets/admin.js"></script>
+</body></html>
